@@ -16,18 +16,14 @@ public class Batalha {
         while (true) {
             turno(p1, p2);
                 if (!p2.estaVivo()) {
+                    System.out.println(p2.getNome()+" foi derrotado!\n"+p1.getNome()+" ganhou!");
                     break;
                 }
             turno(p2, p1);
                 if (!p1.estaVivo()) {
+                    System.out.println(p1.getNome()+" foi derrotado!\n"+p2.getNome()+" ganhou!");
                     break;
                 }
-        }
-        if (p1.estaVivo()) {
-            System.out.println(p2.getNome()+" foi derrotado!\n"+p1.getNome()+" ganhou!");
-        }
-        else {
-            System.out.println(p1.getNome()+" foi derrotado!\n"+p2.getNome()+" ganhou!");
         }
     }
 
