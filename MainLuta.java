@@ -26,7 +26,7 @@ public class MainLuta {
                 p1 = new Personagem("Personagem 1",170,15,1.5,45,20, 20);
         }
 
-        System.out.print("\n1 - Guerreiro\n2 - Arqueiro\n3 - Mago\n4 - Ladrão\nEscolha a classe para o primeiro jogador: ");
+        System.out.print("\n1 - Guerreiro\n2 - Arqueiro\n3 - Mago\n4 - Ladrão\nEscolha a classe para o segundo jogador: ");
         int classe2 = ent.nextInt();
         switch (classe2) {
             case 1:
